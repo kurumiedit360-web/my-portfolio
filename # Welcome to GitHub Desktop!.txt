@@ -1,0 +1,134 @@
+# Welcome to GitHub Desktop!
+
+This is your README. READMEs are where you can communicate what your project is and how to use it.
+
+Write your name on line 6, save it, and then head back to GitHub Desktop.
+import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
+
+function Home() {
+  return (
+    <div>
+      <h1>Welcome to My Portfolio</h1>
+      <p>Hello! I am John Patrick Bareza, a BSIT 2C student at PLSP.</p>
+    </div>
+  );
+}
+
+function About() {
+  return (
+    <div>
+      <h1>About Me</h1>
+      <p>
+        I am John Patrick Bareza, 21 years old, currently studying Bachelor of
+        Science in Information Technology (BSIT 2C) at Pamantasan ng Lungsod ng
+        San Pablo (PLSP).
+      </p>
+    </div>
+  );
+}
+
+function Skills() {
+  return (
+    <div>
+      <h1>Skills</h1>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React JS</li>
+      </ul>
+    </div>
+  );
+}
+
+function Projects() {
+  return (
+    <div>
+      <h1>Projects</h1>
+      <p>Portfolio Website</p>
+      <p>Student Information System</p>
+    </div>
+  );
+}
+
+function Hobbies() {
+  return (
+    <div>
+      <h1>Hobbies</h1>
+      <p>Playing Volleyball</p>
+    </div>
+  );
+}
+
+function Education() {
+  return (
+    <div>
+      <h1>Educational Background</h1>
+      <p>Elementary Graduate</p>
+      <p>High School Graduate</p>
+      <p>Currently 2nd Year BSIT Student at PLSP</p>
+    </div>
+  );
+}
+
+function Achievements() {
+  return (
+    <div>
+      <h1>Achievements and Awards</h1>
+      <p>Top Student in High School</p>
+    </div>
+  );
+}
+
+function Resume() {
+  return (
+    <div>
+      <h1>Resume / CV</h1>
+      <p>Name: John Patrick Bareza</p>
+      <p>Age: 21</p>
+      <p>Course: BSIT 2C</p>
+      <p>School: PLSP</p>
+    </div>
+  );
+}
+
+function Contact() {
+  return (
+    <div>
+      <h1>Contact Page</h1>
+      <p>Email: johnpatrick@example.com</p>
+      <p>Facebook: John Patrick Bareza</p>
+    </div>
+  );
+}
+
+function Gallery() {
+  return (
+    <div>
+      <h1>Gallery</h1>
+      <img
+        src="https://via.placeholder.com/300"
+        alt="Gallery"
+      />
+    </div>
+  );
+}
+
+export default function App() {
+  return (
+    <Router>
+      <nav>
+        <ul>
+          <li><Link to="/">Home</Link></li>
+          <li><Link to="/about">About Me</Link></li>
+          <li><Link to="/skills">Skills</Link></li>
+          <li><Link to="/projects">Projects</Link></li>
+          <li><Link to="/hobbies">Hobbies</Link></li>
+          <li><Link to="/education">Educational Background</Link></li>
+          <li><Link to="/achievements">Achievements</Link></li>
+          <li><Link to="/resume">Resume/CV</Link></li>
+          <li><Link to="/contact">Contact</Link></li>
+          <li><Link to="/gallery">Gallery</Link></li>
+        </ul>
+      </nav>
+      
